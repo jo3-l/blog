@@ -52,4 +52,4 @@ The problem is surprisingly tricker than it seems: there are many ways for a use
 
 ## Contact
 
-I'm happy to chat! You can reach me at jliu1602 [at] gmail.com or via Discord (username jo3_l).
+I'm happy to chat! You can reach me at j [at] hliu.dev or via Discord (username jo3_l).
