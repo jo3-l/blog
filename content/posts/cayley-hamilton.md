@@ -14,7 +14,7 @@ is the reciprocal polynomial of $\chi_A$: that is, the coefficients of $\det(I -
 
 Regard $I - xA$ as an element of $R [[x]]^{n \times n}$, the ring of matrices over formal power series in $x$. Then $I - xA$ is invertible with
 $$ (I - xA)^{-1} = I + xA + x^2 A^2 + \cdots. $$
-On the other hand, since the inverse of a matrix is equal to its adjucate divided by its determinant,
+On the other hand, since the inverse of a matrix is equal to its adjugate divided by its determinant,
 $$ (I - xA)^{-1} = \frac{1}{\operatorname{det} (I - xA)} \operatorname{adj} (I - xA). $$
 Comparing the two display equations and rearranging gives
 $$ \det(I - xA) (I + xA + x^2A^2 + \cdots) = \operatorname{adj}(I - xA). \tag{1} $$
