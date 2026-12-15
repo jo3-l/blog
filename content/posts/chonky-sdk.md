@@ -38,12 +38,12 @@ func init() {
 }
 ```
 
-Thus even if one never uses `AudioVoiceNewParams`, say, it is still used at runtime!
+Thus even if one never uses `AudioVoiceNewParams`, say, it is still referenced at runtime!
 
 ---
 
 A perhaps natural response after reading the above discussion is to blame the problem on Go's linker limitation and on the API generators that the Anthropic and OpenAI SDKs use. I do not agree--though certainly I accept that Anthropic and OpenAI are not completely to blame--for two main reasons.
 
-First, as an end user of these SDKs, the situation is not acceptable. I do not expect to pull in every service type in the Anthropic and OpenAI SDKs and compile 300k lines of code if I simply wish to make a basic LLM call. Even if Go linker limitations and API code generators are ultimately to blame, Anthropic and OpenAI have a duty of care to work around well-known issues and ensure that their packages work as expected.
+First, as an end user of these SDKs, this situation is not acceptable regardless of the underlying cause. I do not expect to pull in every service type in the Anthropic and OpenAI SDKs and compile 300k lines of code if I simply wish to make a basic LLM call. Even if Go linker limitations and API code generators are ultimately to blame, Anthropic and OpenAI have a duty of care to work around well-known issues and ensure that their packages work as expected.
 
-Second, OpenAI and Anthropic are in possession of an army of immensely intelligent, untiring alien coders who ought to be able to easily find suitable fixes. (In fact, after pointing Opus 5.5 at the second issue, it proposed a reasonable fix nearly immediately.) Frontier models can be used not only to write _more_ code, but also to write _higher quality_, _performant_, and _user-friendly_ code. It is disappointing that we do not see more of the latter.
+Second, OpenAI and Anthropic possess an army of immensely intelligent, untiring alien coders who ought to be able to easily fix such obvious issues. (In fact, after pointing Opus 5.5 at the second issue relating to `init` functions, it proposed a reasonable fix nearly immediately.) LLMs can be used not only to write _more_ code, but also to write _higher quality_, _performant_, and _user-friendly_ code. It is disappointing that we do not see more of the latter, especially from the frontier labs.
