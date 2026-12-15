@@ -1,16 +1,16 @@
 ---
-title: The Anthropic and OpenAI SDKs singlehandedly blew up my Go binary size by 75 MB
+title: The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
 date: '2026-12-15'
 summary: A rant about software engineering, plus some details about Go dead-code elimination
 tags: [programming, rant]
 ---
 
-I've been working on a small Go project that uses LLM APIs. The binary size was
-over 100 MB. Of that, 75 MB were due to the Anthropic and OpenAI SDKs. After
+I've been working on a small Go project that uses LLM APIs. To my great surprise, the compiled binary was
+over 100 MB! It turned out that 75 MB of that was the Anthropic and OpenAI SDKs. After
 ripping these bloated beasts out and replacing them with ~100 lines of direct
 API calls, my project builds and installs a ton faster, and is 4x smaller.
-In the post, besides ranting briefly about software engineering, I'll explain why
-Go's dead-code elimination did not help much.
+In this post, besides ranting briefly about the state of software engineering, I'll explain why
+Go's dead-code elimination did not help in this situation.
 
 First, the rant. Once I discovered that the Anthropic and OpenAI SDKs were the culprits, I looked at their respective codebases. Did you know that the Anthropic SDK [requires 2 GB to build](https://github.com/anthropics/anthropic-sdk-go/issues/487)? In fact there are so many files it takes me a fat minute to scroll to the README on GitHub. The story is similar for the OpenAI SDK.
 
