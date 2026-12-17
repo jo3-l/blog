@@ -4,6 +4,13 @@
 #   date:     YYYY-MM-DD           (optional; dated entries sort newest first,
 #                                   undated ones follow in file order)
 
+- id: tree-primality
+  category: math
+  date: 2026-12-17
+  text: |
+    For all $n \ge 3$, the number $\operatorname{TREE}(n)$ is composite. This is not in itself surprising since TREE is incredibly fast-growing, but I would not expect that this kind of statement can be proved at the moment.
+    ([MathOverflow](https://mathoverflow.net/q/510733/598704))
+
 - id: gcc-optimization
   category: programming
   date: 2026-11-28
