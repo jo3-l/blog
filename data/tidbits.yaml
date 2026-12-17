@@ -4,6 +4,14 @@
 #   date:     YYYY-MM-DD           (optional; dated entries sort newest first,
 #                                   undated ones follow in file order)
 
+- id: countable-values-ch
+  category: math
+  date: 2026-12-17
+  text: |
+    Let $\{f\}$ be a family of complex analytic functions. If the set of values $\{f(z)\}$ is countable at each point $z \in \mathbb{C}$, then is the family $\{f\}$ necessarily countable?
+
+    The answer depends on the continuum hypothesis. ([MathOverflow](https://mathoverflow.net/a/1958/598704))
+
 - id: tree-primality
   category: math
   date: 2026-12-17
