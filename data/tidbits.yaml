@@ -4,6 +4,12 @@
 #   date:     YYYY-MM-DD           (optional; dated entries sort newest first,
 #                                   undated ones follow in file order)
 
+- id: r-c-iso
+  category: math
+  date: 2026-12-18
+  text: |
+    Assuming the axiom of choice, $(\mathbb{R}, +)$ and $(\mathbb{C}, +)$ are isomorphic as additive groups.
+
 - id: countable-values-ch
   category: math
   date: 2026-12-17
@@ -16,7 +22,7 @@
   category: math
   date: 2026-12-17
   text: |
-    For all $n \ge 3$, the number $\operatorname{TREE}(n)$ is composite. This is not in itself surprising since TREE is incredibly fast-growing, but I would not expect that this kind of statement can be proved at the moment.
+    For all $n \ge 3$, the number $\operatorname{TREE}(n)$ is composite. This is not in itself surprising since TREE is incredibly fast-growing, but it's surprising that this kind of statement can be proved using current machinery!
     ([MathOverflow](https://mathoverflow.net/q/510733/598704))
 
 - id: gcc-optimization
