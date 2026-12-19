@@ -4,6 +4,12 @@
 #   date:     YYYY-MM-DD           (optional; dated entries sort newest first,
 #                                   undated ones follow in file order)
 
+- id: hardin-taylor
+  category: math
+  date: 2026-12-19
+  text: |
+    Assuming the axiom of choice, it's possible (in theory) to nearly perfectly predict the current and immediate future values of an unknown function $f : \mathbb{R} \to \mathbb{R}$ based on the observed history of previous values. The precise statement and first proof of this result are due to Hardin and Taylor; see also [a nice expository note](https://www.ams.org/journals/notices/202503/noti3098/noti3098.html?adat=March+2025&trk=3098&pdfissue=202503&pdffile=rnoti-p308.pdf&cat=none&type=.html) by Joel David Hamkins.
+
 - id: r-c-iso
   category: math
   date: 2026-12-18
