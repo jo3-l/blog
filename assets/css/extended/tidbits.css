@@ -3,8 +3,13 @@
 .tidbits-filter {
 	display: flex;
 	flex-wrap: wrap;
-	gap: 8px;
+	gap: 2px;
+	width: fit-content;
 	margin: 24px 0;
+	padding: 3px;
+	background: var(--code-bg);
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
 }
 
 .tidbits-filter input {
@@ -14,21 +19,32 @@
 }
 
 .tidbits-filter label {
+	display: flex;
+	align-items: baseline;
+	gap: 6px;
 	cursor: pointer;
-	padding: 4px 12px;
-	border-radius: 999px;
-	border: 1px solid var(--border);
-	background: var(--code-bg);
+	padding: 5px 14px;
+	border-radius: 6px;
 	color: var(--secondary);
-	font-size: 14px;
+	font-size: 0.875rem;
+	font-weight: 500;
 	line-height: 1.6;
 	user-select: none;
 }
 
-.tidbits-filter input:checked + label {
+.tidbits-filter label:hover {
 	color: var(--content);
-	border-color: var(--secondary);
-	font-weight: 600;
+}
+
+.tidbits-filter input:checked + label {
+	color: var(--primary);
+	background: var(--entry);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+/* --entry is too close to --code-bg in dark mode to read as raised. */
+:root[data-theme="dark"] .tidbits-filter input:checked + label {
+	background: var(--tertiary);
 }
 
 .tidbits-filter input:focus-visible + label {
@@ -38,8 +54,8 @@
 
 .tidbits-count {
 	color: var(--secondary);
-	font-weight: 400;
-	font-size: 12px;
+	font-size: 0.75rem;
+	font-variant-numeric: tabular-nums;
 }
 
 .tidbits:has(#tb-math:checked) .tidbit:not([data-cat='math']),
@@ -66,8 +82,15 @@
 	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 }
 
-.tidbit:target {
-	border-color: var(--secondary);
+.tidbit {
+	scroll-margin-top: var(--gap);
+}
+
+/* :root raises specificity past the light-mode border rule above, which otherwise wins. */
+:root .tidbits-list .tidbit:target {
+	--target-border: color-mix(in srgb, var(--accent) 70%, var(--tertiary));
+	border-color: var(--target-border);
+	box-shadow: 0 0 0 1px var(--target-border);
 }
 
 .tidbit-meta {
@@ -76,7 +99,7 @@
 	gap: 8px;
 	margin-bottom: 4px;
 	min-height: 1.4em;
-	font-size: 13px;
+	font-size: 0.8125rem;
 	color: var(--secondary);
 }
 
