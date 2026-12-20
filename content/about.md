@@ -7,14 +7,14 @@ Hi! I'm Joseph Liu, a third-year undergraduate student at the University of Wate
 in computer science and pure mathematics.
 
 I love to program in my free time, and have built and contributed to various open-source projects over the
-years. Aside from programming, I also enjoy blogging, math puzzles, and anime. On occasion
+years. Aside from programming and mathematics, I also enjoy writing, [collecting peculiar trivia](/tidbits), anime, and good food. On occasion
 I play tennis and hike. [Here's some places I've visited.](/travel)
 
 ## Professional experience
 
 My [résumé](/resume.pdf) is available.
 
-- In Summer 2026, I interned at Bloomberg L.P. on the compliance engineering team, where I designed and built a distributed concurrency limiter for a high-volume Airflow data pipeline.
+- In Summer 2026, I interned at Bloomberg L.P. on the compliance engineering team, where I designed and built a distributed concurrency limiter to protect a critical Airflow data pipeline.
 - In Summer 2025, I interned at TD Bank on the enterprise innovation team, where I prototyped open banking integrations using Plaid.
 
 ## Open-source work
@@ -23,7 +23,7 @@ My most popular open-source projects are YAGPDB, a Discord bot written in Go whi
 
 ### YAGPDB: a distributed Discord bot
 
-[YAGPDB](https://yagpdb.xyz) is a large-scale bot for the Discord messaging platform. It's used in ~3.5 million Discord communities and is a surprisingly complex piece of software. I am the top external code contributor with ~130 merged PRs to date---though I'm less active these days---and remain a community administrator.
+[YAGPDB](https://yagpdb.xyz) is a large-scale bot for the Discord messaging platform. It is used in ~3.5 million Discord communities and is a surprisingly complex piece of software. I am the top external code contributor with ~130 merged PRs to date---though I'm less active these days---and remain a community administrator.
 
 My main interest is the bot's dynamic scripting runtime: YAGPDB allows users to write custom programs in a funky DSL which run on the bot's environment. I implemented various new language features, such as break/continue in loops, returning from procedures, and exception handling via try/catch, which are now widely used.
 
@@ -47,8 +47,20 @@ The problem is surprisingly tricker than it seems: there are many ways for a use
 - [**vsHacks**](https://vshacks.github.io/), a hackathon in Vancouver that I co-founded in high school.
 - [**turnstile**](https://github.com/jo3-l/turnstile), a Typst package for typesetting Fitch-style [natural deduction](https://en.wikipedia.org/wiki/Natural_deduction) proofs with a really nice syntax (ab)using Typst term-lists.
 - [**liftoff**](https://github.com/jo3-l/liftoff), an interpreter for a toy programming language in Python.
-- [**wwlocal**](https://github.com/jo3-l/wwlocal), a fast local viewer for the WaterlooWorks job board. Totally vibecoded, but very convenient to use and in my opinion the interface is very intuitive.
 - **assorted solutions to programming puzzles**, for instance [Advent of Code solutions](https://github.com/jo3-l/advent) (I ranked in the top ~150 fastest participants each year, back when the global leaderboard still existed) and [solutions to various programming olympiad problems](https://github.com/jo3-l/cp-practice).
+
+I also have various personal tools written with significant LLM assistance:
+
+- [**wwlocal**](https://github.com/jo3-l/wwlocal), a fast local viewer for the WaterlooWorks job board.
+- [**lonemark**](https://github.com/jo3-l/lonemark), a self-hosted assignment platform with LLM autograding.
+- [**anki-typst**](https://github.com/jo3-l/anki-typst), a VS Code extension that enables writing new Anki cards in Typst and syncing them via AnkiConnect.
+- [**koshot**](https://github.com/jo3-l/koshot), a command-line tool to generate screenshots of books as rendered by KOReader, useful for LLM agent loops that improve epub output appearance.
+
+## My LLM usage policy
+
+I use LLM coding agents liberally these days. However, all the posts on this blog and the documentation for all of my projects are entirely human-written. I will also clearly disclose the extent of LLM usage on new projects that I release. As a matter of personal principle, I release all projects written with significant LLM assistance into the public domain when possible.
+
+You are welcome to submit contributions to my projects with LLM assistance, but I expect all communication to be human-written.
 
 ## Contact
 
