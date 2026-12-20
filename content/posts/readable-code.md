@@ -3,13 +3,14 @@ title: On human-readable code and LLMs
 date: '2026-12-19'
 summary: My guiding principle for writing human-readable code, and whether such details still matter in the age of LLMs
 tags: [programming, llms]
+showTOC: false
 ---
 
 In this post, I want to describe my personal guiding principle on how to design code to be understandable for humans.[^1] I will also comment on why I think human-readable code remains important, even as LLMs become increasingly good at writing correct and efficient programs.
 
 [^1]: I don't claim any originality for this principle. Nonetheless, I decided it would still be useful to write up my take on it so that I have something to refer to in discussions.
 
-## My golden rule
+## The golden rule
 
 My golden rule is that one should aim to minimize the amount of auxiliary information or context needed to reason about any given component of the system. I am deliberately being a bit vague when I say "component"---this could describe anything from a single function to an entire module or service; the principle applies generally. From this rule one can derive many useful and well-known corollaries:
 
