@@ -6,11 +6,11 @@ tags: [math, puzzle]
 showTOC: false
 ---
 
-Here's a quirky little puzzle. Your friend Argyle is an avid collector of checkerboards, but not just any old checkerboards: he only likes _wide_ checkerboards whose width is a multiple of their height.
+Here's a quirky little puzzle. Your friend Argyle is an avid collector of checkerboards, but not just any old checkerboard: he only likes _wide_ checkerboards whose width is a multiple of their height.
 
 One day, visiting Argyle's house, out of sheer boredom you start counting the number of rectangles on some of his checkerboards. For instance, there are $30$ rectangles on a $2 \times 4$ checkerboard.
 
-After spending a frankly absurd amount of time counting rectangles, you notice something peculiar: for some of the checkerboards, the number of rectangles comes out to a _perfect square_. For instance, there are 900 rectangles on a $2 \times 24$ checkerboard, and $900 = 30^2$. However, these special checkerboards are rather elusive: most of the time, the number of rectangles isn't a perfect square, as in the $2 \times 4$ board before.
+After spending a frankly absurd amount of time counting rectangles, you notice something peculiar: for some checkerboards, the number of rectangles comes out to a _perfect square_. For instance, there are 900 rectangles on a $2 \times 24$ checkerboard, and $900 = 30^2$. However, these special checkerboards are rather elusive: most of the time, the number of rectangles isn't a perfect square, as in the $2 \times 4$ board before.
 
 **Can you describe the shapes of all wide checkerboards for which the number of rectangles is a perfect square?**
 
@@ -18,7 +18,7 @@ More precisely, we can state the puzzle as follows. A _wide checkerboard_ has di
 
 ## A strange connection
 
-Perhaps the statement of the puzzle in itself is not too interesting to you. But here is an observation I find strange and beautiful, which significantly increases the mystery of the puzzle to me when I encountered it. Consider the [hyperbolic sine function](https://en.wikipedia.org/wiki/Hyperbolic_functions) $\sinh$. It turns out that there are certain trigonometric identities that express $\sinh^2(nx)$ using only powers of $\sinh x$. For example,
+Perhaps the statement of the puzzle in itself is not too interesting to you. But here is an observation I find strange and beautiful, which significantly added to the mystery of the puzzle when I encountered it. Consider the [hyperbolic sine function](https://en.wikipedia.org/wiki/Hyperbolic_functions) $\sinh$. It turns out that there are certain trigonometric identities that express $\sinh^2(nx)$ using only powers of $\sinh x$. For example,
 
 $$
 \begin{align*}
@@ -46,11 +46,11 @@ $$
 
 You'll have to take my word for it, but the number of rectangles on a $2 \times 242$ checkerboard is $88\,209$, which is a perfect square since $297^2 = 88\,209$.
 
-It turns out that not only does the procedure above always generate perfect-square checkerboards, but it generates all of them! Isn't that just utterly bizarre?
+In fact, one can show that not only does the procedure above always generate perfect-square checkerboards, but it generates all of them! Isn't that just bizarre?
 
 ## Onto you
 
-I encourage you to play around with the puzzle yourself (warning: it is very hard!) To start, it would be nice to find a closed-form formula for the number of squares on a $h$-by-$qh$ checkerboard.
+I encourage you to play around with the puzzle yourself (warning: it is very hard!) To start, it is useful to find a closed-form formula for the number of squares on a $h$-by-$qh$ checkerboard.
 
 <details>
 <summary>Hint 1</summary>
@@ -69,7 +69,7 @@ The Diophantine equation $F(h,q) = s^2$ can be transformed into an instance of P
 <details>
 <summary>Hint 3</summary>
 
-You may need to use the fact that if $a, b$ are positive integers such that $a(b+1)(ab+1)$ is a perfect square, then $(b+1) \mid a(ab+1)$. (This is true, and it can be proved using Vieta jumping!)
+You may need to use the fact that if $a, b$ are positive integers such that $a(b+1)(ab+1)$ is a perfect square, then $(b+1) \mid a(ab+1)$. (This is true, and it can be proved using Vieta jumping.)
 
 </details>
 
