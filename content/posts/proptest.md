@@ -94,7 +94,7 @@ of interesting properties. Most scenarios suffer on both counts: inputs are more
 properties more difficult to coax out.
 
 In the next section, therefore, I'll discuss a real property-based test I wrote as part of the
-[Obscenity project](https;//github.com/jo3-l/obscenity), a profanity detection library for Node.js.
+[Obscenity project](https://github.com/jo3-l/obscenity), a profanity detection library for Node.js.
 
 ## Testing a parser for a DSL
 
