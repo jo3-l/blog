@@ -183,7 +183,7 @@ figure.center img {
 	background: var(--theme);
 }
 
-/* home page (layouts/home.html): intro, then a flat list of posts grouped by year */
+/* home page (layouts/home.html): intro, featured posts, then all posts grouped by year */
 
 .home-info {
 	min-height: 0;
@@ -202,49 +202,41 @@ figure.center img {
 	color: var(--content);
 }
 
-/* the heading doubles as the divider between the intro and the posts: an
-   underline matching the codeblock borders, with the list hanging off it */
-.home-posts {
+/* each section heading doubles as a divider: an underline matching the
+   codeblock borders, with its posts hanging off it */
+.home-section {
 	margin-top: 36px;
 }
 
-.home-posts-title {
-	margin-bottom: 18px;
+.home-section + .home-section {
+	margin-top: 48px;
+}
+
+.home-section-title {
+	margin-bottom: 8px;
 	padding-bottom: 10px;
 	border-bottom: 1px solid var(--tertiary);
-	font-size: 1.25rem;
+	font-size: 1.375rem;
+	line-height: 1.3;
 	font-weight: 600;
 }
 
-.year-label {
-	margin-bottom: 6px;
-	font-size: 0.8125rem;
-	font-weight: 600;
-	letter-spacing: 0.06em;
-	color: var(--secondary);
-}
-
-.year-group + .year-group {
-	margin-top: 28px;
-}
+/* featured posts: title, summary and meta, the whole entry clickable */
 
 .home-entry {
 	position: relative;
-	padding: 22px 0;
-}
-
-.home-entry:first-of-type {
-	padding-top: 4px;
+	padding: 16px 0;
 }
 
 .home-entry-title {
-	font-size: 1.375rem;
-	line-height: 1.3;
+	font-size: 1.1875rem;
+	line-height: 1.35;
 	font-weight: 500;
 	color: var(--accent);
 }
 
-.home-entry:hover .home-entry-title {
+.home-entry:hover .home-entry-title,
+.post-index-link:hover .post-index-title {
 	text-decoration: underline;
 	text-decoration-thickness: 1px;
 	text-decoration-color: color-mix(in srgb, var(--accent) 50%, transparent);
@@ -252,7 +244,7 @@ figure.center img {
 }
 
 .home-entry-summary {
-	margin: 8px 0;
+	margin: 6px 0 8px;
 	font-size: 1rem;
 	line-height: 1.6;
 	color: var(--content);
@@ -264,7 +256,7 @@ figure.center img {
 }
 
 .home-entry-meta {
-	font-size: 0.8125rem;
+	font-size: 0.875rem;
 	color: var(--secondary);
 	font-variant-numeric: tabular-nums;
 }
@@ -272,6 +264,65 @@ figure.center img {
 .home-entry .entry-link:focus-visible {
 	outline: 2px solid var(--primary);
 	outline-offset: 4px;
+}
+
+/* all posts: one row per post, the year in a left column that moves above its
+   posts on narrow screens. Baseline alignment lines the year up with the first
+   title whatever the font sizes. */
+
+.year-group {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	column-gap: 24px;
+	padding: 8px 0;
+	border-bottom: 1px solid var(--border);
+}
+
+.year-label {
+	flex: 0 0 56px;
+	padding-top: 10px;
+	font-size: 0.875rem;
+	font-weight: 500;
+	color: var(--secondary);
+	font-variant-numeric: tabular-nums;
+}
+
+.post-index {
+	flex: 1 1 480px;
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.post-index-link {
+	display: flex;
+	align-items: baseline;
+	gap: 16px;
+	min-height: 44px;
+	padding: 10px 0;
+}
+
+.post-index-link:focus-visible {
+	outline: 2px solid var(--primary);
+	outline-offset: 2px;
+}
+
+.post-index-title {
+	flex: 1 1 auto;
+	min-width: 0;
+	font-size: 1.0625rem;
+	line-height: 1.45;
+	font-weight: 500;
+	color: var(--accent);
+}
+
+.post-index-link time {
+	flex: 0 0 auto;
+	font-size: 0.875rem;
+	color: var(--secondary);
+	font-variant-numeric: tabular-nums;
 }
 
 /* subtler link underlines: thin, muted, solid on hover */
@@ -438,15 +489,15 @@ figure.center img {
 		font-size: 1rem;
 	}
 
-	.home-entry {
-		padding: 18px 0;
-	}
-
 	.home-entry-title {
-		font-size: 1.1875rem;
+		font-size: 1.125rem;
 	}
 
 	.home-entry-summary {
 		font-size: 0.9375rem;
+	}
+
+	.post-index-title {
+		font-size: 1rem;
 	}
 }

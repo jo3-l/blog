@@ -36,7 +36,7 @@
       <li class="tidbit" id="{{ $id }}" data-cat="{{ $e.category }}">
         <div class="tidbit-meta">
           {{- with $e.date }}
-          <time datetime="{{ (time .).Format "2006-01-02" }}">{{ (time .).Format (site.Params.dateFormat | default "02 Jan 2006") }}</time>
+          <time datetime="{{ (time .).Format "2006-01-02" }}">{{ (time .).Format (site.Params.dateFormat | default "Jan 2, 2006") }}</time>
           <span class="tidbit-sep">&middot;</span>
           {{- end }}
           <span class="tidbit-cat">{{ $e.category }}</span>
