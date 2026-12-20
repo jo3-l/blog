@@ -1,0 +1,91 @@
+---
+title: Checkerboards, perfect squares, and hyperbolic sine
+date: '2026-12-20'
+summary: When is the number of rectangles on a checkerboard a perfect square?
+tags: [math, puzzle]
+showTOC: false
+---
+
+Here's a quirky little puzzle. Your friend Argyle is an avid collector of checkerboards, but not just any old checkerboards: he only likes _wide_ checkerboards whose width is a multiple of their height.
+
+One day, visiting Argyle's house, out of sheer boredom you start counting the number of rectangles on some of his checkerboards. For instance, there are $30$ rectangles on a $2 \times 4$ checkerboard.
+
+After spending a frankly absurd amount of time counting rectangles, you notice something peculiar: for some of the checkerboards, the number of rectangles comes out to a _perfect square_. For instance, there are 900 rectangles on a $2 \times 24$ checkerboard, and $900 = 30^2$. However, these special checkerboards are rather elusive: most of the time, the number of rectangles isn't a perfect square, as in the $2 \times 4$ board before.
+
+**Can you describe the shapes of all wide checkerboards for which the number of rectangles is a perfect square?**
+
+More precisely, we can state the puzzle as follows. A _wide checkerboard_ has dimensions $h$-by-$qh$ where $h \in \mathbb{N}$ is the height and $q \in \mathbb{N}$ is the ratio of the width to the height. We want to characterize the pairs $(h, q)$ for which the number of rectangles on a $h$-by-$qh$ checkerboard is a perfect square---that is, describe these pair of integers in a nice way.
+
+## A strange connection
+
+Perhaps the statement of the puzzle in itself is not too interesting to you. But here is an observation I find strange and beautiful, which significantly increases the mystery of the puzzle to me when I encountered it. Consider the [hyperbolic sine function](https://en.wikipedia.org/wiki/Hyperbolic_functions) $\sinh$. It turns out that there are certain trigonometric identities that express $\sinh^2(nx)$ using only powers of $\sinh x$. For example,
+
+$$
+\begin{align*}
+\sinh^2 (2x) &= 4\sinh^4 x + 4\sinh^2 x, \\
+\sinh^2(3x) &= 16\sinh^6 x + 24\sinh^4 x + 9\sinh^2 x, \\
+\sinh^2(4x) &= 64\sinh^8 x + 128\sinh^6 x + 80\sinh^4 x + 16\sinh^2 x;
+\end{align*}
+$$
+
+see [OEIS A082649](https://oeis.org/A082649).
+
+Suppose that we have a height $h$ for our checkerboard in mind. For instance, let's only focus on checkerboards with height $h = 2$. In each of the equations above, every time you see $\sinh^2 x$ on the right side, replace it with $h = 2$. So, using the first equation for $\sinh^2(2x)$ as an example, we get
+
+$$
+4\sinh^4 x + 4\sinh^2 x \longrightarrow 4 \cdot 2^2 + 4 \cdot 2 = 24,
+$$
+
+and, as we saw earlier, the number of rectangles on a $2 \times 24$ checkerboard is a perfect square!
+
+Is it a coincidence? Let's try the second equation:
+
+$$
+16\sinh^6 x + 24\sinh^4 x + 9\sinh^2 x \longrightarrow 16 \cdot 2^3 + 24 \cdot 2^2 + 9 \cdot 2 = 242.
+$$
+
+You'll have to take my word for it, but the number of rectangles on a $2 \times 242$ checkerboard is $88\,209$, which is a perfect square since $297^2 = 88\,209$.
+
+It turns out that not only does the procedure above always generate perfect-square checkerboards, but it generates all of them! Isn't that just utterly bizarre?
+
+## Onto you
+
+I encourage you to play around with the puzzle yourself (warning: it is very hard!) To start, it would be nice to find a closed-form formula for the number of squares on a $h$-by-$qh$ checkerboard.
+
+<details>
+<summary>Hint 1</summary>
+
+Fix the height $h$ and let $F(h, q)$ denote the number of squares on a $h$-by-$qh$ checkerboard (you should have a closed-form expression for $F(h,q)$). We are interested in solutions to the Diophantine equation $F(h,q) = s^2$.
+
+</details>
+
+<details>
+<summary>Hint 2</summary>
+
+The Diophantine equation $F(h,q) = s^2$ can be transformed into an instance of Pell's equation.
+
+</details>
+
+<details>
+<summary>Hint 3</summary>
+
+You may need to use the fact that if $a, b$ are positive integers such that $a(b+1)(ab+1)$ is a perfect square, then $(b+1) \mid a(ab+1)$. (This is true, and it can be proved using Vieta jumping!)
+
+</details>
+
+<details>
+<summary>Solution</summary>
+
+I may expand this post to include a better exposition of the solution at some point, but for now you will have to be content with [my old answer on Math Stack Exchange](https://math.stackexchange.com/a/5089234/1674765). The variables $k$ and $m$ in the answer correspond to $h$ and $q$ in this post.
+
+</details>
+
+## History of the puzzle
+
+(Be warned if you are interested in trying the problem: spoilers ahead!)
+
+This puzzle, perhaps surprisingly, has some sentimental value to me. When I was in my final year of high school, a kid in the math club I ran at school asked me this problem. After trying the problem without much luck (including running various computational experiments), I gave up, searched for the problem online, and found that the original source was a little-known olympiad problem book titled [_Combinatorial Explorations_](https://cms.math.ca/wp-content/uploads/2022/12/ATOM-V-Combinatorial-Explorations.pdf) (2005) by Hoshino and McLoughlin. To my despair, there was no posted solution!
+
+A year later, still having not made any progress, I set off for the University of Waterloo to begin my undergrad studies, though I kept the problem at the back of my mind. In my first term at Waterloo I shared the problem with some folks in the enriched math courses I was taking, in hopes they would come up with a solution. No dice.
+
+Several more months passed; it was now summer. On a whim I shared the problem with my now-girlfriend---though she was just a friend at the time :)---and, lo and behold, the next day she sent me an elegant solution. On checking it over, though, I realized there was a gap: at one point, the solution implicitly assumed that if $a(b+1)(ab+1)$ is a perfect square, then $b+1$ divides $a(ab+1)$. It is not at all obvious that this assumption holds---but surprisingly, after extensive computational experiments, it did. Yet we had no proof. At this point, I gave up and posted the assumption as a conjecture on the [Math Stack Exchange](https://math.stackexchange.com/questions/5089072/if-ab1ab1-is-a-perfect-square-then-does-b1-mid-aab1-always-hol) forum. Two days later I received [an ingenious proof](https://math.stackexchange.com/a/5089350/1674765) by user Mastrem there using [Vieta jumping](https://en.wikipedia.org/wiki/Vieta_jumping). At last, the puzzle was solved! I happily tracked down and messaged the kid who asked me the problem originally, who was happy to see his question answered after a mere two years. In addition, I sent an email to the authors of the book in which the problem appeared, after which I learnt that Dr. Hoshino had created this problem himself and only had a partial solution two decades ago. $\square$
