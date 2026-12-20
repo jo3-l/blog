@@ -4,6 +4,15 @@
 #   date:     YYYY-MM-DD           (optional; dated entries sort newest first,
 #                                   undated ones follow in file order)
 
+- id: gcd-weird
+  category: math
+  date: 2026-12-20
+  text: |
+    Pick two pairs of positive integers at random. The probability that they have the same gcd is 2/5.
+
+    More precisely, for $N\in \mathbb{N}$, choose integers $a,b,c,d$ independently and uniformly from $[1,N]$.
+    Then $P[\gcd(a,b) = \gcd(c,d)] = 2/5$. ([Noam's Mathematical Miscellany](https://people.math.harvard.edu/~elkies/Misc/))
+
 - id: c-reserved-identifier
   category: programming
   date: 2026-12-19
@@ -123,7 +132,7 @@
   text: |
     Pick two pairs of numbers at random. The probability that the pair with the larger sum also has the larger product is 11/12.
 
-    Formally, given $N \in \mathbb{N}$, choose integers $a,b,c,d$ uniformly at random from $[1,N]$. Then $P[ad>bc \mid a+d>b+c] \to 11/12$ as $N \to \infty$. ([John D. Cook's blog](https://www.johndcook.com/blog/2026/11/03/fraction-comparison-trick-revisited/))
+    More precisely, given $N \in \mathbb{N}$, choose integers $a,b,c,d$ independently and uniformly from $[1,N]$. Then $P[ad>bc \mid a+d>b+c] \to 11/12$ as $N \to \infty$. ([John D. Cook's blog](https://www.johndcook.com/blog/2026/11/03/fraction-comparison-trick-revisited/))
 
 - id: rust-inference-weird
   category: programming
@@ -245,7 +254,9 @@
   category: programming
   date: 2026-09-14
   text: |
-    [Crit](https://crit.md/) is a local UI for reviewing LLM-generated output. At a glance it looks more polished (less slop) than other tools of its kind, so I'm giving it a try.
+    [Crit](https://crit.md/) is a local UI for reviewing LLM-generated output. At a glance it looks more polished than other tools of its kind, so I'm giving it a try.
+
+    [Update several months later: it works great. Highly recommend.]
 
 - id: reading-code-ai
   category: programming
