@@ -1,19 +1,25 @@
 {{- /*
 	Extracted from https://github.com/adityatelange/hugo-PaperMod/blob/5a4651783fa9159123d947bd3511b355146d4797/layouts/partials/social_icons.html,
-	with a custom Discord icon that shows a tooltip displaying my username on hover or
-	focus. It is a button so keyboard and touch users can reach the tooltip too.
+	with a custom Discord icon that shows my username in a tooltip on hover or focus and
+	copies it to the clipboard on click.
 */ -}}
 
 <div class="social-icons" {{ with .align}}align="{{.}}" {{- end }}>
     {{- range site.Params.socialIcons }}
 
 	{{- if eq .name "discord" }}
-	<button type="button" class="discord-container" aria-label="Discord username: jo3_l">
+	{{- $username := "jo3_l" }}
+	<button type="button" class="discord-container" data-username="{{ $username }}"
+		aria-label="Copy Discord username {{ $username }}">
         {{ partial "svg.html" . }}
         <span class="tooltip" aria-hidden="true">
-            Username: <code>jo3_l</code>
+            <span class="tooltip-prompt">Discord: <code>{{ $username }}</code></span>
+            <span class="tooltip-copied">Copied!</span>
         </span>
     </button>
+    <span class="visually-hidden" role="status"></span>
+	{{- $discordCopy := resources.Get "js/discord-copy.js" | js.Build (dict "minify" true) | fingerprint }}
+	<script defer src="{{ $discordCopy.RelPermalink }}" integrity="{{ $discordCopy.Data.Integrity }}"></script>
 	{{- else }}
 	<a href="{{ trim .url " " | safeURL }}" target="_blank" rel="noopener noreferrer me"
 		title="{{ (.title | default .name) | title }}">

@@ -123,11 +123,52 @@ figure.center img {
 	border-top-color: var(--entry);
 }
 
-/* :focus rather than :focus-visible so a tap on touch screens also shows it */
+/* a transparent strip over the gap below the tooltip, so the pointer can move
+   onto it without the tooltip disappearing */
+.tooltip::before {
+	content: "";
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	height: 4px;
+}
+
 .discord-container:hover .tooltip,
-.discord-container:focus .tooltip {
+.discord-container:focus-visible .tooltip,
+.discord-container.copied .tooltip {
 	opacity: 1;
 	visibility: visible;
+}
+
+.discord-container.dismissed .tooltip {
+	opacity: 0;
+	visibility: hidden;
+}
+
+.discord-container .tooltip-copied,
+.discord-container.copied .tooltip-prompt {
+	display: none;
+}
+
+.discord-container.copied .tooltip-copied {
+	display: inline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tooltip {
+		transition: none;
+	}
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
 }
 
 /* adjust copy button colors */
@@ -276,7 +317,10 @@ figure.center img {
 	align-items: baseline;
 	column-gap: 24px;
 	padding: 8px 0;
-	border-bottom: 1px solid var(--border);
+}
+
+.year-group + .year-group {
+	border-top: 1px solid var(--border);
 }
 
 .year-label {

@@ -10,10 +10,9 @@ params:
     title: Hi, I'm Joseph.
     content: |
       I study computer science and pure mathematics at the University of Waterloo. Welcome to my small slice of the web :)
-      In addition to longer-form blogs, I also post shorter notes and links to pieces I enjoyed on the [tidbits page](/tidbits).
+      In addition to longer-form writing, I also post shorter remarks and trivia on my [tidbits page](/tidbits).
 
-      Perhaps you'd like to learn a bit more [about me](/about). To get in touch, email me at j [at] hliu.dev;
-      I am also active on Discord as jo3_l.
+      Perhaps you'd like to learn a bit more [about me](/about). To get in touch, email me at j [at] hliu.dev.
 
   title: Joe's Blog
   author: Joseph Liu
