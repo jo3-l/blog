@@ -14,7 +14,7 @@ After spending a frankly absurd amount of time counting rectangles, you notice s
 
 **Can you describe the shapes of all wide checkerboards for which the number of rectangles is a perfect square?**
 
-We can formulate the puzzle more precisely as follows. A _wide checkerboard_ has dimensions $h$-by-$qh$ where $h \in \mathbb{N}$ is the height and $q \in \mathbb{N}$ is the ratio of the width to the height. We seek a 'nice' description of the pairs $(h, q)$ for which the number of rectangles on a $h$-by-$qh$ checkerboard is a perfect square (for instance, write down a recurrence relation that generates all such pairs).
+We can formulate the puzzle more precisely as follows. A _wide checkerboard_ has dimensions $h$-by-$kh$ where $h \in \mathbb{N}$ is the height and $k \in \mathbb{N}$ is the ratio of the width to the height. We seek a 'nice' description of the pairs $(h, k)$ for which the number of rectangles on a $h$-by-$kh$ checkerboard is a perfect square (for instance, write down a recurrence relation that generates all such pairs).
 
 ## A strange connection
 
@@ -50,39 +50,52 @@ One can show that not only does the procedure above always generate perfect-squa
 
 ## Onto you
 
-I encourage you to play around with the puzzle yourself (warning: it is very hard!) To start, it is useful to find a closed-form formula for the number of squares on a $h$-by-$qh$ checkerboard.
+I encourage you to play around with the puzzle yourself (warning: it is very hard!)
 
 <details>
 <summary>Hint 1</summary>
 
-Fix the height $h$ and let $F(h, q)$ denote the number of squares on a $h$-by-$qh$ checkerboard (you should have a closed-form expression for $F(h,q)$). We are interested in solutions to the Diophantine equation $F(h,q) = s^2$.
+Let $f(h,k)$ denote the number of rectangles on a $h$-by-$kh$ checkerboard. Find a closed-form expression for $f(h,k)$.
 
 </details>
 
 <details>
 <summary>Hint 2</summary>
 
-The Diophantine equation $F(h,q) = s^2$ can be transformed into an instance of Pell's equation.
+Show that $f(h,k)$ is a perfect square $\iff$ $k(h+1)(kh+1)$ is a perfect square. Thus we need to solve the Diophantine equation $k(h+1)(kh+1) = z^2$.
 
 </details>
 
 <details>
 <summary>Hint 3</summary>
 
-You may need to use the fact that if $a, b$ are positive integers such that $a(b+1)(ab+1)$ is a perfect square, then $(b+1) \mid a(ab+1)$. (This is true, and it can be proved using Vieta jumping.)
+Fix the height $h$. Use substitutions to rewrite $k(h+1)(kh+1)=z^2$ in the form of a [Pell's equation](https://en.wikipedia.org/wiki/Pell%27s_equation) $x^2-Dy^2=1$, where the parameter $D$ depends only on $h$.
+
+</details>
+
+<details>
+<summary>Hint 4</summary>
+
+The following is true: for any positive integers $h$, $k$, if $k(h+1)(kh+1)$ is a perfect square, then necessarily $(h+1) \mid k(kh+1)$. Proving this is quite hard but you can do it using Vieta jumping.
 
 </details>
 
 <details>
 <summary>Solution</summary>
 
-I may expand this post to include a better exposition of the solution at some point, but for now you will have to be content with [my old answer on Math Stack Exchange](https://math.stackexchange.com/a/5089234/1674765). The variables $k$ and $m$ in the answer correspond to $h$ and $q$ in this post.
+I claim that
+
+**Theorem.** Fix the height $h$. The valid values of $k$ are in one-to-one correspondence with the solutions of a [Pell's equation](https://en.wikipedia.org/wiki/Pell%27s_equation) $x^2 - 4h(h+1)y^2 = 1$.
+
+As a corollary, using the theory of Pell's equations we can derive, say, an explicit recurrence for the solutions (any other method to solve Pell's equation can be used as well). Moreover, using [the connection between Pell's equation and Chebyshev polynomials](https://en.wikipedia.org/wiki/Pell%27s_equation#Chebyshev_polynomials) and the property $T_n (\cosh \theta) = \cosh (n \theta)$ (where $T_n$ is the $n$th Chebyshev polynomial), we can prove the strange connection to $\sinh$ described earlier in the post.
+
+For a proof of the theorem, see [my answer on Math Stack Exchange](https://math.stackexchange.com/a/5089234/1674765); note that the variable $m$ in the answer corresponds to the height $h$ in this post.
 
 </details>
 
 ## History of the puzzle
 
-(Be warned if you are interested in trying the problem: spoilers ahead!)
+(Be warned if you are interested in trying the problem: minor spoilers ahead!)
 
 This puzzle, perhaps surprisingly, has some sentimental value to me. When I was in my final year of high school, a kid in the math club I organized asked me this problem. After trying to solve it without much luck (including running various computational experiments), I gave up, searched for the problem online, and found that the original source was a little-known olympiad problem book titled [_Combinatorial Explorations_](https://cms.math.ca/wp-content/uploads/2022/12/ATOM-V-Combinatorial-Explorations.pdf) (2005) by Hoshino and McLoughlin. To my disappointment, there was no posted solution nor any discussion of the problem online...
 
