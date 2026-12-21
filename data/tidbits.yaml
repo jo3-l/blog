@@ -11,7 +11,7 @@
     Pick two pairs of positive integers at random. The probability that they have the same gcd is 2/5.
 
     More precisely, for $N\in \mathbb{N}$, choose integers $a,b,c,d$ independently and uniformly from $[1,N]$.
-    Then $P[\gcd(a,b) = \gcd(c,d)] = 2/5$. ([Noam's Mathematical Miscellany](https://people.math.harvard.edu/~elkies/Misc/))
+    Then $P[\gcd(a,b) = \gcd(c,d)] \to 2/5$ as $N \to \infty$. ([Noam's Mathematical Miscellany](https://people.math.harvard.edu/~elkies/Misc/))
 
 - id: c-reserved-identifier
   category: programming
