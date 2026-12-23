@@ -19,7 +19,7 @@ params:
   description:
     My small slice of the web—occasional musings on math, programming,
     and other topics
-  dateFormat: "Jan 2, 2006"
+  dateFormat: "January 2, 2006"
   social: true
   socialIcons:
     - name: github
