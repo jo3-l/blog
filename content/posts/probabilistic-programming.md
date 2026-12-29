@@ -8,11 +8,13 @@ featured: true
 
 <!-- prettier-ignore-start -->
 
-Consider the following contrived problem, which you might see in a particularly evil statistics textbook.
+Consider the following contrived problem, which you might see in an evil statistics textbook.
 
-> A machine produces parts; the number $N$ made in a shift follows a $\mathrm{Poisson}(20)$ distribution. At the start of each shift the machine is recalibrated, and with probability 0.1 the calibration is off. When calibration is off, each part is defective with probability 0.6; when it's fine, 0.05.
+> A machine produces a batch of $N\sim \mathrm{Poisson}(20)$ parts. The machine is calibrated correctly with probability $0.9$. When calibrated correctly, each part in the batch is defective with probability $0.05$, but when miscalibrated the defect probability increases to $0.6$.
 >
-> An inspector checks every part produced during a shift, rejecting a defective part with probability 0.9 and mistakenly rejecting a good part with probability 0.02. For one shift, you observe the number $R$ of parts the inspector rejected. Given that $R \ge 1$, how many defective parts do you expect were shipped that shift?
+> An inspector then checks each part, rejecting each defective part with probability $0.9$ and mistakenly rejecting each good part with probability $0.02$. Rejected parts are discarded, and the rest are shipped.
+>
+> You learn that the inspector rejected at least one part. What is the expected number of defective parts that were shipped?
 
 I don't know about you, but I would not be happy to see this problem on an exam.[^1]
 
