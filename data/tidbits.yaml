@@ -4,6 +4,16 @@
 #   date:     YYYY-MM-DD           (optional; dated entries sort newest first,
 #                                   undated ones follow in file order)
 
+- id: model-mouse
+  category: math
+  date: 2026-12-30
+  text: |
+    In model theory there is a concept of a _mouse_, which has nothing to do with
+    the rodent 🐭. One amusing story for the origin of the name goes as follows:
+    "Jensen [the inventor of mice] dictated to a note-taker or typist 'we call models with
+    such-and-such properties nice', the note-taker either misheard or mis-typed,
+    and Jensen decided he liked the typo enough to keep it". ([Math Stack Exchange](https://math.stackexchange.com/q/1401036/1674765))
+
 - id: gcd-weird
   category: math
   date: 2026-12-20
