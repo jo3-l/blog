@@ -38,7 +38,7 @@ cascade:
   - target:
       path: /posts/**
     params:
-      ShowToc: true
+      ShowToc: false
 
 menu:
   main:

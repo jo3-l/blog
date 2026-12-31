@@ -3,6 +3,7 @@ title: The algebraic structure of regular expressions
 date: '2026-10-17'
 summary: Converting NFAs to regular expressions by solving linear systems of equations
 tags: [programming, math]
+showTOC: true
 ---
 
 <!-- prettier-ignore-start -->

@@ -3,6 +3,7 @@ title: Perspectives on LLM-assisted development
 date: '2026-07-14'
 summary: Articles and posts about LLM-assisted development that I found interesting and are not slop, plus some of my opinions
 tags: [llms, programming]
+showTOC: true
 ---
 
 Work in progress.[^1]

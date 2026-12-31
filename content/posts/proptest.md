@@ -4,6 +4,7 @@ date: '2024-08-11'
 summary: 'Tests that expose gaps in your thinking instead of confirming what you already know'
 description: 'Tests that expose gaps in your thinking instead of confirming what you already know'
 tags: [programming, testing]
+showTOC: true
 ---
 
 When I first started programming, writing tests felt like a chore; a checklist item of sorts to

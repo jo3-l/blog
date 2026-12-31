@@ -3,7 +3,6 @@ title: Checkerboards, perfect squares, and hyperbolic sine
 date: '2026-12-20'
 summary: When is the number of rectangles on a checkerboard a perfect square?
 tags: [math, puzzle]
-showTOC: false
 ---
 
 Here's an odd little puzzle. Your friend Argyle is an avid collector of checkerboards, but not just any old checkerboard: he only likes _wide_ checkerboards whose width is a multiple of their height.

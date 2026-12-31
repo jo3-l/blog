@@ -3,7 +3,6 @@ title: On human-readable code and LLMs
 date: '2026-12-19'
 summary: My guiding principle for writing human-readable code, and whether such details still matter in the age of LLMs
 tags: [programming, llms]
-showTOC: false
 ---
 
 In this post, I want to describe my personal guiding principle on how to design code for human understandability.[^1] I also comment on why I think human-readable code remains important, even as LLMs become increasingly capable at writing correct and efficient programs.

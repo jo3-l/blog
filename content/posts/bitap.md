@@ -4,6 +4,7 @@ date: '2026-09-07'
 tags: [programming, algorithms]
 summary: An exposition of the bitap or shift-and exact string matching algorithm
 featured: true
+showTOC: true
 ---
 
 A classic problem is to find the first occurrence of a pattern $P$ in a string $T$. There are various classic algorithms to solve this problem efficiently, such as [Boyer-Moore](https://en.wikipedia.org/wiki/Boyer%E2%80%93Moore_string-search_algorithm), [Knuth-Morris-Pratt](https://en.wikipedia.org/wiki/Knuth%E2%80%93Morris%E2%80%93Pratt_algorithm), and [Two-Way](https://en.wikipedia.org/wiki/Two-way_string-matching_algorithm). In this post I want to provide an exposition of a less well-known algorithm, the _bitap_ or _shift-and_ algorithm[^1], that runs efficiently when the pattern $P$ is relatively short (of length less than the width of a machine word). Despite its constraints, I like it a lot because it is simple both to understand and to implement, relatively efficient for short strings, and uses bit operations in a particularly elegant fashion.
@@ -12,9 +13,7 @@ A classic problem is to find the first occurrence of a pattern $P$ in a string $
 
 To show that the algorithm is as simple conceptually as claimed, let me try to derive it incrementally starting from the most naive string matching algorithm.
 
-## Deriving bitap
-
-### The naive algorithm
+## Step 1: The naive algorithm
 
 The simplest brute-force algorithm to solve the string matching problem just tries to match the pattern $P$ starting from each possible position in the string $T$.
 
@@ -40,7 +39,7 @@ outer:
 }
 ```
 
-### The naive algorithm, but make it streaming
+## Step 2: The naive algorithm, but make it streaming
 
 Let's now impose an additional constraint to motivate us to change the algorithm a little: instead of being given all the characters of the text $T$ at once, suppose that they are now provided in the form of a _stream_, one character at a time. (Perhaps $T$ is very long and we do not wish to load all its contents into memory at once.)
 
@@ -107,7 +106,7 @@ func matchOnepassInt(T, P string) int {
 
 How can we improve this algorithm further? One observation we can make is that the in-progress states in `active` are now always integers between `0` and `len(P)`, the length of the pattern. If $P$ is not too long, there may be a more efficient way to represent the `active` set instead of a list of integers. This idea is what leads us to our next modification, using _bitsets_ and bit manipulation, from which the bitap algorithm arises.
 
-### Bit manipulation
+## Step 3: Bit manipulation
 
 Indeed, if $P$ is relatively short, say `len(P) < 64`, then we can pack the set of active states into a single integer (understood as a 64-bit bitset). So, for instance, if `active = {1, 2, 7}`, then
 

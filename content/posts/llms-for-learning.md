@@ -3,6 +3,7 @@ title: Musings on using LLMs for learning
 date: '2026-11-22'
 summary: Some concrete examples of how I'm using LLMs to learn concepts in math and CS
 tags: [math, programming, llms]
+showTOC: true
 ---
 
 ## Introduction
