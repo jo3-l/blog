@@ -9,7 +9,7 @@ To cap off a year of renewed activity on this blog, I decided it would be nice t
 
 ## Beyond Waterloo: summer and fall
 
-After completing my 2B term at Waterloo, I spent my summer in New York City [interning at Bloomberg](/posts/big-apple-26), which was great fun.
+After completing my 2B term at Waterloo, I spent an incredible summer in New York City [interning at Bloomberg](/posts/big-apple-26).
 
 In the fall, I then set off to London, UK for an academic exchange term at [King's College London](https://www.kcl.ac.uk/). (If by chance you happen to read this post and are thinking about an exchange in the UK or at King's specifically, feel free to email me.) Compared to the usual hectic terms at Waterloo and even work terms, I had significantly more free time while on exchange, which I split between an undergraduate research role, writing blog posts, and of course travelling Europe. I have a separate section about my writing activity this year, so I'll just talk about research and travel here. My longtime interest in compilers led me to work with [Dr. Yizhou Zhang](https://cs.uwaterloo.ca/~yizhou/) on _probabilistic programming languages_, a research area at the intersection of compiler design and Bayesian statistics. More specifically, I researched compilation rules extending some of Dr. Zhang's previous work to support a more flexible loop construct. The experience was great fun and I learnt a lot about statistics and probabilistic programming in general, though I'm afraid my biggest insight is that research is hard!
 
