@@ -23,7 +23,7 @@ As for travel, besides the UK, I visited four other countries (Switzerland, Ital
 
 - In Germany, I met [my friend Luca](https://github.com/l-zeuch) in person after many years tinkering on software projects together. Afterward I had a delightful time visiting the 11 different Christmas markets of Lübeck.
 
-I greatly enjoyed my time studying abroad overall. It's a real privilege to both have the time and means to travel freely for an entire term. My main (minor) gripe is that exams at King's occur in January: this poses no logistical problem as exchange students may take them online, but is nonetheless irksome as it means one has to study over the break. Oh well :-)
+I greatly enjoyed my time studying abroad overall. It's a real privilege to both have the time and means to travel freely for an entire term. My main (minor) gripe is that exams at King's occur in January: this poses no logistical problem as exchange students may take them online, but is nonetheless irksome as it means one has to study over the break. Oh well :)
 
 ## Blogging more
 
@@ -56,4 +56,4 @@ Let me now put the rosy-eyed view aside and write a bit about two aspects of LLM
 
 The second concerning aspect of LLMs is simply that as far as I can tell we... don't really seem to know what's going on under the hood. It is astounding that a black box of matrix multiplications has generated a proof of the Riemann hypothesis. So, how did it do it? I'm not sure even the researchers in the labs have an answer for _why_ LLMs exhibit superintelligence (in coding and mathematics). [Earlier this month mech interp expert Neel Nanda resigned from GDM](https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development) on the basis that the labs are developing LLMs too fast for interpretability to catch up. I think that LLMs _can_ be understood, but time is required---time that the labs do not appear to be investing at the moment, and perhaps never will out of fear that some hostile company or government will speed past them. The cat is thoroughly out of the bag, and we are stuck working with jagged superintelligence that we don't fully understand.
 
-On that pleasant note, thanks to everyone who made 2026 a great year!
+On that pleasant note, thanks to everyone who made 2026 a great year! I'll be in San Francisco during the spring and Austin during the summer for work. Please feel free to reach out if you're in the area :)
