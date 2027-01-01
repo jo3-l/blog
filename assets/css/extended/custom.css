@@ -228,7 +228,7 @@ figure.center img {
 
 .home-info {
 	min-height: 0;
-	margin: 40px 0;
+	margin: 24px 0;
 }
 
 .home-info .entry-header h1 {
@@ -250,7 +250,7 @@ figure.center img {
 }
 
 .home-section + .home-section {
-	margin-top: 48px;
+	margin-top: 40px;
 }
 
 .home-section-title {
@@ -266,7 +266,7 @@ figure.center img {
 
 .home-entry {
 	position: relative;
-	padding: 16px 0;
+	padding: 12px 0;
 }
 
 .home-entry-title {
@@ -307,34 +307,23 @@ figure.center img {
 	outline-offset: 4px;
 }
 
-/* all posts: one row per post, the year in a left column that moves above its
-   posts on narrow screens. Baseline alignment lines the year up with the first
-   title whatever the font sizes. */
+/* all posts: a heading per year, then one row per post with the date in a left column */
 
 .year-group {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: baseline;
-	column-gap: 24px;
-	padding: 8px 0;
+	margin-top: 16px;
 }
 
 .year-group + .year-group {
-	border-top: 1px solid var(--border);
+	margin-top: 36px;
 }
 
 .year-label {
-	flex: 0 0 56px;
-	padding-top: 10px;
-	font-size: 0.875rem;
-	font-weight: 500;
-	color: var(--secondary);
-	font-variant-numeric: tabular-nums;
+	font-size: 1.0625rem;
+	line-height: 1.45;
+	font-weight: 600;
 }
 
 .post-index {
-	flex: 1 1 480px;
-	min-width: 0;
 	margin: 0;
 	padding: 0;
 	list-style: none;
@@ -363,7 +352,7 @@ figure.center img {
 }
 
 .post-index-link time {
-	flex: 0 0 auto;
+	flex: 0 0 3.5rem;
 	font-size: 0.875rem;
 	color: var(--secondary);
 	font-variant-numeric: tabular-nums;
@@ -523,10 +512,6 @@ figure.center img {
 
 	.md-content h4 {
 		font-size: 1rem;
-	}
-
-	.home-info {
-		margin: 24px 0;
 	}
 
 	.home-info .entry-content {

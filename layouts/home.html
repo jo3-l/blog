@@ -42,11 +42,11 @@
 			{{- range .Pages }}
 			<li>
 				<a class="post-index-link" href="{{ .Permalink }}">
+					<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
 					<span class="post-index-title">
 						{{- .Title }}
 						{{- if .Draft }} <span class="entry-hint" title="Draft">(draft)</span>{{ end -}}
 					</span>
-					<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02" }}</time>
 				</a>
 			</li>
 			{{- end }}
